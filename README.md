@@ -1,6 +1,6 @@
 # pedicure-bin
 
-Tools for pedigree tables, and pedigree and marker derived relationship
+An `R` package for pedigree tables, and pedigree and marker derived relationship
 matrices. Some methods include:
 
 - Compute the numerator relationship matrix and its inverse directly from
