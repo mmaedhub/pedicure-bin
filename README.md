@@ -19,7 +19,6 @@ Compiled `pedicure` packages for
 
 systems are
 under the [releases](https://github.com/mmaedhub/pedicure-bin/releases) tab.
-homepage.
 
 For macOS on Apple Silicon (for example) install from the system command line with
 
